@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Settings</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+background:#f4f6f9;
+
+}
+
+.container{
+
+padding:18px;
+
+}
+
+.header{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+background:#111827;
+
+color:white;
+
+padding:18px;
+
+border-radius:18px;
+
+margin-bottom:20px;
+
+}
+
+.header h1{
+
+font-size:24px;
+
+}
+
+.backBtn{
+
+width:50px;
+
+height:50px;
+
+border:none;
+
+border-radius:50%;
+
+background:#2563eb;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+}
+
+.section{
+
+background:white;
+
+padding:18px;
+
+border-radius:15px;
+
+margin-bottom:18px;
+
+box-shadow:0 3px 10px rgba(0,0,0,.1);
+
+}
+
+.section h2{
+
+margin-bottom:15px;
+
+color:#111827;
+
+}
+
+input{
+
+width:100%;
+
+height:50px;
+
+padding:12px;
+
+border:1px solid #ccc;
+
+border-radius:10px;
+
+font-size:16px;
+
+margin-top:10px;
+
+}
+
+.settingRow{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:14px 0;
+
+border-bottom:1px solid #eee;
+
+}
+
+.settingRow:last-child{
+
+border-bottom:none;
+
+}
+
+.switch{
+
+width:55px;
+
+height:28px;
+
+}
+
+.saveBtn{
+
+width:100%;
+
+height:55px;
+
+border:none;
+
+border-radius:15px;
+
+background:#16a34a;
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+margin-top:20px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h1>
+
+⚙️ Settings
+
+</h1>
+
+<button
+
+class="backBtn"
+
+onclick="history.back()">
+
+⬅
+
+</button>
+
+</div>
+
+<div class="section">
+
+<h2>
+
+📱 App Settings
+
+</h2>
+
+<label>
+
+App Name
+
+</label>
+
+<input
+
+id="appName"
+
+placeholder="VideoCircle">
+
+</div>
+
+<div class="section">
+
+<h2>
+
+🛠 System Settings
+
+</h2>
+<div class="settingRow">
+
+<span>
+🚧 Maintenance Mode
+</span>
+
+<input
+type="checkbox"
+id="maintenance"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+👤 User Registration
+</span>
+
+<input
+type="checkbox"
+id="registration"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+🎥 Video Upload
+</span>
+
+<input
+type="checkbox"
+id="upload"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+❤️ Likes
+</span>
+
+<input
+type="checkbox"
+id="likes"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+💬 Comments
+</span>
+
+<input
+type="checkbox"
+id="comments"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+🚩 Reports
+</span>
+
+<input
+type="checkbox"
+id="reports"
+class="switch">
+
+</div>
+
+<div class="settingRow">
+
+<span>
+📢 Announcement
+</span>
+
+<input
+type="checkbox"
+id="announcement"
+class="switch">
+
+</div>
+
+</div>
+
+<button
+
+class="saveBtn"
+
+onclick="saveSettings()">
+
+💾 Save Settings
+
+</button>
+
+</div>
+
+<script type="module"
+src="settings.js">
+
+</script>
+
+</body>
+
+</html>

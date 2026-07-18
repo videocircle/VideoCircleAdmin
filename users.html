@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>All Users</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>👥 All Users</h1>
+
+<input
+type="text"
+id="searchUser"
+placeholder="🔍 Search User..."
+onkeyup="searchUsers()">
+
+<div id="usersList">
+
+Loading...
+
+</div>
+
+<button
+onclick="history.back()">
+
+⬅ Back
+
+</button>
+
+</div>
+
+<!-- ========================= -->
+<!-- User Modal -->
+<!-- ========================= -->
+
+<div id="userModal" class="modal">
+
+<div class="modal-box">
+
+<img
+id="modalPhoto"
+class="user-photo">
+
+<h2 id="modalName"></h2>
+
+<p id="modalEmail"></p>
+
+<p id="modalPhone"></p>
+
+<hr>
+
+<p id="modalStatus"></p>
+
+<p id="modalJoinDate"></p>
+
+<div class="action-buttons">
+
+<button
+id="banUserBtn"
+onclick="openBanDialog()">
+
+🚫 Ban User
+
+</button>
+
+<button
+id="deleteUserBtn"
+onclick="openDeleteDialog()">
+
+🗑 Delete User
+
+</button>
+
+<button
+onclick="closeUserModal()">
+
+❌ Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Ban Dialog -->
+<!-- ========================= -->
+
+<div
+id="banDialog"
+class="modal">
+
+<div class="modal-box">
+
+<h2 id="banTitle">
+
+🚫 Ban User
+
+</h2>
+
+<p id="banMessage">
+
+Are you sure?
+
+</p>
+
+<button
+id="confirmBanBtn"
+onclick="confirmBanUser()">
+
+🚫 Ban User
+
+</button>
+
+<button
+onclick="closeBanDialog()">
+
+Cancel
+
+</button>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+<!-- Delete Dialog -->
+<!-- ========================= -->
+
+<div
+id="deleteDialog"
+class="modal">
+
+<div class="modal-box">
+
+<h2>
+
+🗑 Delete User
+
+</h2>
+
+<p>
+
+This action cannot be undone.
+
+</p>
+
+<button
+id="confirmDeleteBtn"
+onclick="confirmDeleteUser()">
+
+Delete
+
+</button>
+
+<button
+onclick="closeDeleteDialog()">
+
+Cancel
+
+</button>
+
+</div>
+
+</div>
+
+<script
+type="module"
+src="users.js">
+
+</script>
+
+</body>
+
+</html>

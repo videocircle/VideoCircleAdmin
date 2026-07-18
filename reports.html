@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Reports</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+
+margin:0;
+font-family:Arial;
+background:#f4f4f4;
+
+}
+
+.header{
+
+background:#000;
+color:white;
+
+padding:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+.header button{
+
+background:none;
+
+border:none;
+
+color:white;
+
+font-size:22px;
+
+cursor:pointer;
+
+background:brown;
+  
+width:80px;
+}
+
+.search-box{
+
+padding:15px;
+
+}
+
+.search-box input{
+
+width:100%;
+
+padding:12px;
+
+font-size:16px;
+
+border-radius:10px;
+
+border:1px solid #ccc;
+
+box-sizing:border-box;
+
+}
+
+#reportsList{
+
+padding:15px;
+
+}
+
+.report-card{
+
+background:white;
+
+border-radius:12px;
+
+padding:15px;
+
+margin-bottom:15px;
+
+box-shadow:0 2px 6px rgba(0,0,0,.1);
+
+}
+
+.report-card h3{
+
+margin:0 0 10px;
+
+}
+
+.status{
+
+display:inline-block;
+
+padding:5px 10px;
+
+border-radius:20px;
+
+background:orange;
+
+color:white;
+
+font-size:13px;
+
+margin-top:8px;
+
+}
+
+.view-btn{
+
+margin-top:12px;
+
+width:100%;
+
+height:45px;
+
+border:none;
+
+border-radius:10px;
+
+background:black;
+
+color:white;
+
+font-size:16px;
+
+}
+.modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:rgba(0,0,0,.6);
+
+justify-content:center;
+align-items:center;
+
+z-index:9999;
+
+}
+
+.modal.show{
+
+display:flex;
+
+}
+
+.modal-box{
+
+background:#fff;
+
+width:90%;
+max-width:380px;
+
+padding:20px;
+
+border-radius:15px;
+
+text-align:center;
+
+}
+
+.modal-box button{
+
+width:100%;
+
+height:45px;
+
+margin-top:12px;
+
+border:none;
+
+border-radius:10px;
+
+background:black;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+<button onclick="history.back()">
+⬅
+</button>
+
+<h2>
+  🚩 Reports
+</h2>
+
+</div>
+
+<div class="search-box">
+
+<input
+
+id="searchReport"
+
+placeholder="Search Reports..."
+
+onkeyup="searchReports()">
+
+</div>
+
+<div id="reportsList">
+
+</div>
+<div id="reportModal" class="modal">
+
+    <div class="modal-box">
+
+        <h2>🚩 Report Details</h2>
+
+        <p><b>Video:</b></p>
+        <p id="modalVideo">Loading...</p>
+
+        <p><b>Owner:</b></p>
+        <p id="modalOwner">Loading...</p>
+
+        <p><b>Reporter:</b></p>
+        <p id="modalReporter">Loading...</p>
+
+        <p><b>Reason:</b></p>
+        <p id="modalReason">Loading...</p>
+
+        <p><b>Status:</b></p>
+        <p id="modalStatus">Loading...</p>
+
+        <button
+id="hideVideoBtn"
+onclick="toggleHideVideo()">
+
+👁 Hide Video
+
+        </button>
+
+        <button
+id="resolveBtn"
+onclick="resolveReport()">
+
+✅ Resolve Report
+
+        </button>
+
+        <button
+id="deleteBtn"
+onclick="deleteReport()">
+
+🗑 Delete Report
+
+        </button>
+
+        <button onclick="closeReportModal()">
+            ❌ Close
+        </button>
+
+    </div>
+
+</div>
+<script type="module" src="reports.js"></script>
+
+</body>
+
+</html>
